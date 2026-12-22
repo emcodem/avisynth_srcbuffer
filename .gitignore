@@ -1,0 +1,6 @@
+build*/
+*.dll
+*.so
+*.lib
+*.exp
+*.obj
